@@ -1,0 +1,160 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(137deg, #fbe311, #261606);
+    min-height: 100vh;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 500px;
+    margin: auto;
+    background: #f7f9ec;
+    padding: 28px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    margin: 0 0 4px;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #2d2d3a;
+    text-align: center;
+}
+
+.subtitle {
+    text-align: center;
+    color: #5e4074;
+    font-size: 0.9rem;
+    margin: 0 0 24px;
+}
+
+.input-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.input-box input {
+    flex: 1;
+    padding: 12px 14px;
+    border: 1.5px solid #e4e4ee;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.input-box input:focus {
+    border-color: #5e4074;
+}
+
+.input-box button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+    background: #7c6cf6;
+    color: #fff;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.input-box button:hover {
+    background: #58f0bd;
+}
+
+.input-box button:active {
+    transform: scale(0.97);
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 4px;
+    border-bottom: 1px solid #eee;
+    animation: fadeIn 0.25s ease;
+}
+
+li:last-child {
+    border-bottom: none;
+}
+
+.habit-info {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.habit-name {
+    font-size: 0.98rem;
+    color: #2d2d3a;
+}
+
+.habit-name.completed {
+    text-decoration: line-through;
+    color: #b3b3c0;
+}
+
+.streak {
+    background: #f0edfe;
+    color: #7c6cf6;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 3px 8px;
+    border-radius: 20px;
+    white-space: nowrap;
+}
+
+.habit-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.habit-actions input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    accent-color: #67d5f7;
+    cursor: pointer;
+}
+
+.delete-btn {
+    background: none;
+    border: none;
+    color: #d9d9e3;
+    font-size: 1.1rem;
+    cursor: pointer;
+    line-height: 1;
+    transition: color 0.2s ease;
+}
+
+.delete-btn:hover {
+    color: #ff5c5c;
+}
+
+.empty-state {
+    text-align: center;
+    color: #b3b3c0;
+    font-size: 0.9rem;
+    padding: 20px 0 4px;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-4px); }
+    to { opacity: 1; transform: translateY(0); }
+}
