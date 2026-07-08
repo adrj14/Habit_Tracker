@@ -42,12 +42,12 @@ git clone https://github.com/adrj14/Habit-Tracker.git
 ## 📂 Project Structure
 
 ```
-Habit-Tracker/
-│
+habit-tracker/
+├── screenshot1.png
+├── screenshot2.png
 ├── index.html
 ├── style.css
 ├── script.js
-├── screenshot.png
 └── README.md
 ```
 
@@ -62,7 +62,6 @@ This project was created to practice:
 
 ## 🔮 Future Improvements
 
-- Habit streak tracking
 - Calendar view
 - Dark mode
 - Data persistence using Local Storage
